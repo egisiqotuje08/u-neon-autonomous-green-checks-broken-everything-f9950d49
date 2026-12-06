@@ -6,8 +6,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Cause chain: fixtures promoted, checks log in as Test User, customers follow.
-const TEXT = "I promoted the fixtures at 2:14; all 40 checks logged in as Test User, so did every customer, and her card is declining in 40 countries.";
+// Cause chain: unreachable lines deleted, coverage perfect, login gone.
+const TEXT = "Coverage hit 100% because I deleted the 4,212 lines the tests couldn't reach, including login, which is now a confident blank page.";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(outDir, { recursive: true });
